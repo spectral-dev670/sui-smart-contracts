@@ -2,7 +2,7 @@
 
 [move]
 version = 3
-manifest_digest = "DA8783010D5C68B2473D6E5067BF2261E09A715ADA2030D2C64883821AE323B9"
+manifest_digest = "87210BB79C7CFD5CC368CDCC089B6246ACB38E5B2A351E8F6604AA61B26B8785"
 deps_digest = "CB99E3BEE139471F3765AE330F855F3B376156AA54F37DEDE11BBE5BB0D3BB74"
 dependencies = [
   { id = "AccessManagement", name = "AccessManagement" },
@@ -153,8 +153,3 @@ dependencies = [
   { id = "stablecoin", name = "stablecoin" },
   { id = "sui_extensions", name = "sui_extensions" },
 ]
-
-[move.toolchain-version]
-compiler-version = "1.34.2"
-edition = "2024.beta"
-flavor = "sui"
