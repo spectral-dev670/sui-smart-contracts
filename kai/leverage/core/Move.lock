@@ -2,10 +2,11 @@
 
 [move]
 version = 3
-manifest_digest = "87210BB79C7CFD5CC368CDCC089B6246ACB38E5B2A351E8F6604AA61B26B8785"
-deps_digest = "CB99E3BEE139471F3765AE330F855F3B376156AA54F37DEDE11BBE5BB0D3BB74"
+manifest_digest = "DEB67F17FA8276E4F4A5C0D812BD4A80336097C5CE2CD522DC286FF1D53E6257"
+deps_digest = "D7FB1F2E1A893B9A0E80A392473710373DE5791D3AC8F6D898803754B2ADAE6B"
 dependencies = [
   { id = "AccessManagement", name = "AccessManagement" },
+  { id = "BluefinSpot", name = "BluefinSpot" },
   { id = "CetusClmm", name = "CetusClmm" },
   { id = "FlowxClmm", name = "FlowxClmm" },
   { id = "MoveStdlib", name = "MoveStdlib" },
@@ -42,6 +43,16 @@ source = { local = "../../../access-management" }
 
 dependencies = [
   { id = "MoveStdlib", name = "MoveStdlib" },
+  { id = "Sui", name = "Sui" },
+]
+
+[[move.package]]
+id = "BluefinSpot"
+source = { git = "https://github.com/fireflyprotocol/bluefin-spot-contract-interface.git", rev = "5e70db0", subdir = "" }
+
+dependencies = [
+  { id = "CetusClmm", name = "CetusClmm" },
+  { id = "IntegerMate", name = "IntegerMate" },
   { id = "Sui", name = "Sui" },
 ]
 
